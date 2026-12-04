@@ -1,5 +1,5 @@
 :{$PORT} {
-    root * POS
+    root * .
     try_files {path} /index.html
     file_server
 }
