@@ -132435,7 +132435,7 @@ break
 case 31:s=4
 break
 case 34:s=36
-return A.e(m.A("stock_movements").U(0,"id, movement_type, quantity_delta, unit_cost, batch_number, expiry_date, notes, created_at, inventory_items(name, unit)").v("location_id",n.a.e).aO(0,"created_at",!1).cb(35),$async$fg)
+return A.e(m.A("stock_movements").U(0,"id, movement_type, quantity_delta, quantity_change, unit_cost, batch_number, expiry_date, notes, created_at, inventory_items(name, unit)").v("location_id",n.a.e).aO(0,"created_at",!1).cb(35),$async$fg)
 case 36:a7=d0
 b0.f=A.a([],b2)
 p=38
@@ -133417,7 +133417,7 @@ b7=i.gbt().e.a
 b5=b7==null?null:b7.r
 b5=b5==null?null:b5.a
 s=28
-return A.e(b9.aK(0,A.A(["company_id",d,"location_id",b8,"inventory_item_id",b,"movement_type","purchase","quantity_delta",l,"unit_cost",m,"batch_number",a0,"expiry_date",k,"notes","Opening Stock","created_by",b5],c5,c6)),$async$$0)
+return A.e(b9.aK(0,A.A(["company_id",d,"location_id",b8,"inventory_item_id",b,"movement_type","purchase","quantity_delta",l,"quantity_change",l,"unit_cost",m,"batch_number",a0,"expiry_date",k,"notes","Opening Stock","created_by",b5],c5,c6)),$async$$0)
 case 28:case 25:case 8:d=n.ay
 if(d.e!=null)A.al(d,!1).a2(null)
 s=29
@@ -134086,7 +134086,7 @@ a6=h.gbt().e.a
 a6=a6==null?null:a6.r
 a6=a6==null?null:a6.a
 s=12
-return A.e(d.aK(0,A.A(["company_id",a2,"location_id",a1,"inventory_item_id",a3,"movement_type",a4,"quantity_delta",m,"unit_cost",k,"batch_number",j,"expiry_date",i,"notes",a5,"created_by",a6],t.N,t.X)),$async$$0)
+return A.e(d.aK(0,A.A(["company_id",a2,"location_id",a1,"inventory_item_id",a3,"movement_type",a4,"quantity_delta",m,"quantity_change",m,"unit_cost",k,"batch_number",j,"expiry_date",i,"notes",a5,"created_by",a6],t.N,t.X)),$async$$0)
 case 12:s=e.b==="purchase"&&m>0&&Math.abs(l-k)>0.0001?13:14
 break
 case 13:s=15
@@ -134218,7 +134218,7 @@ b5=n.gbt().e.a
 b5=b5==null?null:b5.r
 b5=b5==null?null:b5.a
 s=14
-return A.e(b4.aK(0,A.A(["company_id",b0,"location_id",b3,"inventory_item_id",i,"movement_type","stock_count","quantity_delta",e,"unit_cost",d,"notes","Physical Count ("+b2+")"+b1,"created_by",b5],a7,a5)),$async$$0)
+return A.e(b4.aK(0,A.A(["company_id",b0,"location_id",b3,"inventory_item_id",i,"movement_type","stock_count","quantity_delta",e,"quantity_change",e,"unit_cost",d,"notes","Physical Count ("+b2+")"+b1,"created_by",b5],a7,a5)),$async$$0)
 case 14:case 12:++k
 case 8:a.length===a1||(0,A.F)(a),++a8
 s=7
@@ -134724,30 +134724,30 @@ h=B.e.l(b,2)
 return A.ad(f,A.c1(!1,f,f,f,!0,f,f,f,!0,f,l,f,f,f,f,f,!1,f,f,f,f,f,k,f,i,f,A.a6(A.a([A.h(j+h+" "+a0,f,f,f,f,A.aX(f,f,m?B.bt:B.t,f,f,f,f,f,f,f,f,14,f,f,B.al,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),A.h("AED "+B.e.l(e.br(c.h(d,"total_value")),2),f,f,f,f,B.fi,f,f,f)],g),B.fz,B.eq,B.w,0,B.F),f),B.G,f,f,new A.ar(B.A,f,n,a,f,f,B.Y),f,f,B.f6,f,f,f,f)},
 $S:46}
 A.b3Z.prototype={
-$2(a,b){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=this.a,f=g.ch[b],e=J.B(f),d=g.br(e.h(f,"quantity_delta")),c=e.h(f,"inventory_items")
-g=c!=null
-s=g?J.d(c,"name"):"Item"
-r=g?J.d(c,"unit"):""
-g=e.h(f,"batch_number")
-q=g==null?h:J.c(g)
-g=e.h(f,"expiry_date")
-p=g==null?h:J.c(g)
-g=A.W(12)
-o=A.bc(B.ad,1)
-n=d>=0
-m=n?B.DX:B.DY
-m=A.e7(m,n?B.bc:B.t,h,h)
-l=A.h(A.f(s)+" ("+J.c(e.h(f,"movement_type")).toUpperCase()+")",h,h,h,h,B.eV,h,h,h)
-k=e.h(f,"notes")
-k=k==null?h:J.c(k)
-e=k==null?B.i.a9(J.c(e.h(f,"created_at")),0,16):k
-k=q!=null&&q.length!==0?" \u2022 Batch: "+q:""
-j=p!=null&&p.length!==0?" \u2022 Exp: "+p:""
-j=A.h(e+k+j,h,h,h,h,h,h,h,h)
-e=n?"+":""
-k=B.e.l(d,3)
-i=A.f(r)
-return A.ad(h,A.c1(!1,h,h,h,!0,h,h,h,!0,h,m,h,h,h,h,h,!1,h,h,h,h,h,j,h,l,h,A.h(e+k+" "+i,h,h,h,h,A.aX(h,h,n?B.bc:B.t,h,h,h,h,h,h,h,h,h,h,h,B.av,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),h),B.G,h,h,new A.ar(B.A,h,o,g,h,h,B.Y),h,h,B.f6,h,h,h,h)},
+$2(a,b){var s,r,q,p,o,n,m,l,k,j,i=null,h=this.a,g=h.ch[b],f=J.B(g),e=f.h(g,"quantity_delta"),d=h.br(e==null?f.h(g,"quantity_change"):e),c=f.h(g,"inventory_items")
+h=c!=null
+s=h?J.d(c,"name"):"Item"
+r=h?J.d(c,"unit"):""
+h=f.h(g,"batch_number")
+q=h==null?i:J.c(h)
+h=f.h(g,"expiry_date")
+p=h==null?i:J.c(h)
+h=A.W(12)
+e=A.bc(B.ad,1)
+o=d>=0
+n=o?B.DX:B.DY
+n=A.e7(n,o?B.bc:B.t,i,i)
+m=A.h(A.f(s)+" ("+J.c(f.h(g,"movement_type")).toUpperCase()+")",i,i,i,i,B.eV,i,i,i)
+l=f.h(g,"notes")
+l=l==null?i:J.c(l)
+f=l==null?B.i.a9(J.c(f.h(g,"created_at")),0,16):l
+l=q!=null&&q.length!==0?" \u2022 Batch: "+q:""
+k=p!=null&&p.length!==0?" \u2022 Exp: "+p:""
+k=A.h(f+l+k,i,i,i,i,i,i,i,i)
+f=o?"+":""
+l=B.e.l(d,3)
+j=A.f(r)
+return A.ad(i,A.c1(!1,i,i,i,!0,i,i,i,!0,i,n,i,i,i,i,i,!1,i,i,i,i,i,k,i,m,i,A.h(f+l+" "+j,i,i,i,i,A.aX(i,i,o?B.bc:B.t,i,i,i,i,i,i,i,i,i,i,i,B.av,i,i,!0,i,i,i,i,i,i,i,i),i,i,i),i),B.G,i,i,new A.ar(B.A,i,e,h,i,i,B.Y),i,i,B.f6,i,i,i,i)},
 $S:46}
 A.b6M.prototype={
 $0(){return this.a.acI()},
