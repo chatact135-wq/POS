@@ -129251,11 +129251,11 @@ $0(){A.ai(this.a,!1).Y(null)
 return null},
 $S:0}
 A.aQi.prototype={
-$0(){var s=0,r=A.t(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1
-var $async$$0=A.o(function(c2,c3){if(c2===1){o.push(c3)
-s=p}for(;;)switch(s){case 0:b7=B.h.A(n.c.a.a)
-b8=B.h.A(n.d.a.a)
-if(J.ab(b7)===0||J.ab(b8)===0||n.e<=0){n.f.S(t.q).f.aJ(B.bun)
+$0(){var s=0,r=A.t(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2
+var $async$$0=A.o(function(c3,c4){if(c3===1){o.push(c4)
+s=p}for(;;)switch(s){case 0:b8=B.h.A(n.c.a.a)
+b9=B.h.A(n.d.a.a)
+if(J.ab(b8)===0||J.ab(b9)===0||n.e<=0){n.f.S(t.q).f.aJ(B.bun)
 s=1
 break}d=n.b
 c=n.a
@@ -129271,13 +129271,13 @@ l=a
 s=!c.r?7:8
 break
 case 7:a=l.v("expenses").P(0,"id, expense_date, total_amount").t("company_id",d.a.c).t("is_voided",!1)
-a=A.cr(a.bY(a.bZ("vendor_name","ilike."+b7)),a.$ti.c)
+a=A.cr(a.bY(a.bZ("vendor_name","ilike."+b8)),a.$ti.c)
 s=9
-return A.e(A.cr(a.bY(a.bZ("invoice_serial_number","ilike."+b8)),a.$ti.c).bx(1).d_(),$async$$0)
-case 9:k=c3
+return A.e(A.cr(a.bY(a.bZ("invoice_serial_number","ilike."+b9)),a.$ti.c).bx(1).d_(),$async$$0)
+case 9:k=c4
 if(k!=null){b.$1(new A.aQ4(c))
 a=n.f
-if(a.e!=null)a.S(t.q).f.aJ(A.bI(null,null,null,B.bg,null,B.u,null,A.h('Duplicate warning: bill "'+A.f(b8)+'" from "'+A.f(b7)+'" already exists ('+A.f(J.d(k,"expense_date"))+"). Click Save again to confirm override.",null,null,null,null,null,null,null,null),null,B.a9,null,null,null,null,null,null,null,null,null,null))
+if(a.e!=null)a.S(t.q).f.aJ(A.bI(null,null,null,B.bg,null,B.u,null,A.h('Duplicate warning: bill "'+A.f(b9)+'" from "'+A.f(b8)+'" already exists ('+A.f(J.d(k,"expense_date"))+"). Click Save again to confirm override.",null,null,null,null,null,null,null,null),null,B.a9,null,null,null,null,null,null,null,null,null,null))
 s=1
 break}case 8:a=l.gb5().e.a
 a=a==null?null:a.r
@@ -129298,22 +129298,24 @@ a3=c.a
 a4=B.h.A(n.y.a.a)
 if(a4.length===0)a4=null
 a5=B.h.A(n.z.a.a)
-if(a5.length===0)a5=a3+" ("+A.f(b8)+")"
-a6=A.aC(B.e.k(n.e,2))
-a7=n.w
-a8=c.b
-a9=c.c
-b0=A.aC(J.cD(h,2))
-b1=h>0?d.n5(new A.aD(Date.now(),0,!1).aK().aM(144e8)):null
-b2=B.h.A(n.as.a.a)
-b3=b2.length===0
-b4=b3?null:b2
-if(b3)b2=null
-b3=t.N
-b5=t.X
+if(a5.length===0)a5=a3+" ("+A.f(b9)+")"
+a6=n.e
+a7=A.aC(B.e.k(a6,2))
+a6=A.aC(B.e.k(a6,2))
+a8=n.w
+a9=c.b
+b0=c.c
+b1=A.aC(J.cD(h,2))
+b2=h>0?d.n5(new A.aD(Date.now(),0,!1).aK().aM(144e8)):null
+b3=B.h.A(n.as.a.a)
+b4=b3.length===0
+b5=b4?null:b3
+if(b4)b3=null
+b4=t.N
+b6=t.X
 s=10
-return A.e(a.aw(0,A.z(["company_id",a2,"location_id",a1,"expense_code",i,"expense_date",m,"category",a3,"vendor_name",b7,"provider_trn",a4,"invoice_serial_number",b8,"description",a5,"amount",a6,"vat_amount",n.Q,"total_amount",a7,"payment_status",a8,"payment_method",a9,"paid_amount",b0,"payment_date",b1,"attachment_url",b4,"receipt_url",b2,"is_paper_receipt",c.d,"registered_by_name",d.u3(),"created_by",j],b3,b5)).P(0,"id").el(0),$async$$0)
-case 10:g=c3
+return A.e(a.aw(0,A.z(["company_id",a2,"location_id",a1,"expense_code",i,"expense_date",m,"category",a3,"vendor_name",b8,"provider_trn",a4,"invoice_serial_number",b9,"description",a5,"amount",a7,"net_amount",a6,"vat_amount",n.Q,"total_amount",a8,"payment_status",a9,"payment_method",b0,"paid_amount",b1,"payment_date",b2,"attachment_url",b5,"receipt_url",b3,"is_paper_receipt",c.d,"registered_by_name",d.u3(),"created_by",j],b4,b6)).P(0,"id").el(0),$async$$0)
+case 10:g=c4
 f=J.c(J.d(g,"id"))
 s=h>0?11:12
 break
@@ -129321,12 +129323,12 @@ case 11:p=14
 a=l.v("expense_payments")
 a1=d.a
 s=17
-return A.e(a.aw(0,A.z(["company_id",a1.c,"location_id",a1.d,"expense_id",f,"payment_date",d.n5(new A.aD(Date.now(),0,!1).aK().aM(144e8)),"amount_aed",A.aC(J.cD(h,2)),"payment_method",c.c,"reference_no",b8,"recorded_by",j,"recorded_by_name",d.u3()],b3,b5)),$async$$0)
+return A.e(a.aw(0,A.z(["company_id",a1.c,"location_id",a1.d,"expense_id",f,"payment_date",d.n5(new A.aD(Date.now(),0,!1).aK().aM(144e8)),"amount_aed",A.aC(J.cD(h,2)),"payment_method",c.c,"reference_no",b9,"recorded_by",j,"recorded_by_name",d.u3()],b4,b6)),$async$$0)
 case 17:p=4
 s=16
 break
 case 14:p=13
-b9=o.pop()
+c0=o.pop()
 s=16
 break
 case 13:s=4
@@ -129335,12 +129337,12 @@ case 16:case 12:p=19
 a=l.v("expense_audit_log")
 a1=d.a
 s=22
-return A.e(a.aw(0,A.z(["company_id",a1.c,"location_id",a1.d,"expense_id",f,"action","created","after_data",A.z(["expense_code",i,"provider",b7,"serial",b8,"total",a7,"payment_status",c.b],b3,t.K),"actor_id",j,"actor_name",d.u3()],b3,b5)),$async$$0)
+return A.e(a.aw(0,A.z(["company_id",a1.c,"location_id",a1.d,"expense_id",f,"action","created","after_data",A.z(["expense_code",i,"provider",b8,"serial",b9,"total",a8,"payment_status",c.b],b4,t.K),"actor_id",j,"actor_name",d.u3()],b4,b6)),$async$$0)
 case 22:p=4
 s=21
 break
 case 19:p=18
-c0=o.pop()
+c1=o.pop()
 s=21
 break
 case 18:s=4
@@ -129349,7 +129351,7 @@ case 21:a=d.a
 a1=a.c
 a=a.d
 s=23
-return A.e(A.dI("BILL_REGISTERED",null,j,d.u3(),null,null,a7,null,"EXPENSE",a1,i,"expense",a,null),$async$$0)
+return A.e(A.dI("BILL_REGISTERED",null,j,d.u3(),null,null,a8,null,"EXPENSE",a1,i,"expense",a,null),$async$$0)
 case 23:a=n.f
 if(a.e!=null)A.ai(a,!1).Y(null)
 s=24
@@ -129359,8 +129361,8 @@ p=2
 s=6
 break
 case 4:p=3
-c1=o.pop()
-e=A.ah(c1)
+c2=o.pop()
+e=A.ah(c2)
 b.$1(new A.aQ5(c))
 if(d.c==null){s=1
 break}n.f.S(t.q).f.aJ(A.bI(null,null,null,B.t,null,B.u,null,A.h("Error saving bill: "+A.f(e),null,null,null,null,null,null,null,null),null,B.a9,null,null,null,null,null,null,null,null,null,null))
@@ -129550,13 +129552,13 @@ h=n.r
 e=n.a
 d=t.z
 s=3
-return A.e(m.v("expenses").au(0,A.z(["vendor_name",B.h.A(h.a.a),"category",e.a,"description",B.h.A(n.w.a.a),"amount",a3,"vat_amount",f,"total_amount",j],d,d)).t("id",k),$async$$0)
+return A.e(m.v("expenses").au(0,A.z(["vendor_name",B.h.A(h.a.a),"category",e.a,"description",B.h.A(n.w.a.a),"amount",a3,"net_amount",a3,"vat_amount",f,"total_amount",j],d,d)).t("id",k),$async$$0)
 case 3:p=5
 c=m.v("expense_audit_log")
 b=g.a
 a=t.N
 s=8
-return A.e(c.aw(0,A.z(["company_id",b.c,"location_id",b.d,"expense_id",k,"action","edited","before_data",A.c1(i,a,d),"after_data",A.z(["vendor_name",B.h.A(h.a.a),"category",e.a,"amount",a3,"total_amount",j],a,t.K),"reason",a1,"actor_id",l,"actor_name",g.u3()],a,t.X)),$async$$0)
+return A.e(c.aw(0,A.z(["company_id",b.c,"location_id",b.d,"expense_id",k,"action","edited","before_data",A.c1(i,a,d),"after_data",A.z(["vendor_name",B.h.A(h.a.a),"category",e.a,"amount",a3,"net_amount",a3,"total_amount",j],a,t.K),"reason",a1,"actor_id",l,"actor_name",g.u3()],a,t.X)),$async$$0)
 case 8:p=2
 s=7
 break
