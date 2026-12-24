@@ -1,11 +1,11 @@
 {
-    "name": "flutter_mobile_pos",
-    "short_name": "flutter_mobile_pos",
+    "name": "ASQEX • Business Solution Technology",
+    "short_name": "ASQEX",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "ASQEX — Multi-Restaurant POS & Management System.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
