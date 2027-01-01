@@ -3,10 +3,10 @@
     "short_name": "ASQEX",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
+    "background_color": "#16171A",
+    "theme_color": "#C8102E",
     "description": "ASQEX — Multi-Restaurant POS & Management System.",
-    "orientation": "portrait-primary",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
